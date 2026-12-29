@@ -1,3 +1,6 @@
+> **[Nightfall Cortex has moved to its new home →](https://github.com/clivendon/Nightfall-Cortex)**
+> This repository stays online for existing downloads and Android update checks.
+
 <p align="center"><img src="community/brand/lockup.svg" width="424" alt="Nightfall Relay"></p>
 
 <p align="center"><strong>Start a task on your PC. Check on it from your phone.</strong><br>Talk or type, use a local model or a cloud provider, and pick up the same conversation on Android.</p>
